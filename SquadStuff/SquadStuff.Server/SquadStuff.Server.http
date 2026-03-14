@@ -1,0 +1,6 @@
+@SquadStuff.Server_HostAddress = http://localhost:5047
+
+GET {{SquadStuff.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
